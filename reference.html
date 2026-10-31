@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Persian Quick Reference</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js" defer></script>
+</head>
+<body class="dense-page reference-sheet">
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="reference.html" aria-current="page">Quick Reference</a></li>
+      <li><a href="verbs.html">Verb Conjugations</a></li>
+      <li><a href="vocabulary.html">Vocabulary</a></li>
+      <li><a href="tips.html">Tips &amp; Patterns</a></li>
+    </ul>
+    <button id="theme-toggle" type="button">Dark Mode</button>
+  </nav>
+  <h1>Persian · Quick Reference</h1>
+  <p class="chart-key">Spoken Tehran first; <span class="formal">(formal)</span> only where different. Person = hue; past = deep, present = pale. sg. = singular; pl. = plural.</p>
+  <main class="sheet-grid">
+    <section class="card">
+      <h3>Pronouns &amp; Verb Endings</h3>
+      <table class="compact-table">
+        <tr><th>Person</th><th>Pronoun</th><th>Past</th><th>Present</th></tr>
+        <tr data-person="1sg"><td>1sg · I</td><td>man <span class="persian" lang="fa">من</span></td><td class="past">-am</td><td class="present">-am</td></tr>
+        <tr data-person="2sg"><td>2sg · you</td><td>to <span class="persian" lang="fa">تو</span></td><td class="past">-i</td><td class="present">-i</td></tr>
+        <tr data-person="3sg"><td>3sg · he/she/it</td><td>un <span class="formal">(u)</span> <span class="persian" lang="fa">او</span></td><td class="past">—</td><td class="present">-e <span class="formal">(-ad)</span></td></tr>
+        <tr data-person="1pl"><td>1pl · we</td><td>mâ <span class="persian" lang="fa">ما</span></td><td class="past">-im</td><td class="present">-im</td></tr>
+        <tr data-person="2pl"><td>2pl · you*</td><td>shomâ <span class="persian" lang="fa">شما</span></td><td class="past">-in <span class="formal">(-id)</span></td><td class="present">-in <span class="formal">(-id)</span></td></tr>
+        <tr data-person="3pl"><td>3pl · they</td><td>unâ <span class="formal">(ânhâ)</span> <span class="persian" lang="fa">آنها</span></td><td class="past">-an <span class="formal">(-and)</span></td><td class="present">-an <span class="formal">(-and)</span></td></tr>
+      </table>
+      <p>* Shomâ also addresses one person politely. Pronouns can be omitted when the verb identifies the person.</p>
+    </section>
+    <section class="card">
+      <h3>To Be · budan</h3>
+      <table class="compact-table">
+        <tr><th>Person</th><th>Past<br><small>Stem: bud</small></th><th>Present<br><small>Attached / independent</small></th><th>Present negative<br><small>Base: nist</small></th></tr>
+        <tr data-person="1sg"><td>man</td><td class="past"><b>bud</b>am</td><td class="present">-am / <b>hast</b>am</td><td class="present"><b>nist</b>am</td></tr>
+        <tr data-person="2sg"><td>to</td><td class="past"><b>bud</b>i</td><td class="present">-i / <b>hast</b>i</td><td class="present"><b>nist</b>i</td></tr>
+        <tr data-person="3sg"><td>un</td><td class="past"><b>bud</b></td><td class="present">-e <span class="formal">(-ast)</span> / <b>hast</b></td><td class="present"><b>nist</b></td></tr>
+        <tr data-person="1pl"><td>mâ</td><td class="past"><b>bud</b>im</td><td class="present">-im / <b>hast</b>im</td><td class="present"><b>nist</b>im</td></tr>
+        <tr data-person="2pl"><td>shomâ</td><td class="past"><b>bud</b>in <span class="formal">(budid)</span></td><td class="present">-in <span class="formal">(-id)</span> / <b>hast</b>in <span class="formal">(hastid)</span></td><td class="present"><b>nist</b>in <span class="formal">(nistid)</span></td></tr>
+        <tr data-person="3pl"><td>unâ</td><td class="past"><b>bud</b>an <span class="formal">(budand)</span></td><td class="present">-an <span class="formal">(-and)</span> / <b>hast</b>an <span class="formal">(hastand)</span></td><td class="present"><b>nist</b>an <span class="formal">(nistand)</span></td></tr>
+      </table>
+    </section>
+    <section class="card">
+      <h3>Verb Building</h3>
+      <table class="compact-table">
+        <tr><th>Tense</th><th>Formula</th><th>Example · 1sg</th></tr>
+        <tr><td>Simple past</td><td>past stem + ending</td><td data-person="1sg" class="past"><b>raft</b>am</td></tr>
+        <tr><td>Past negative</td><td>na- + past stem + ending</td><td data-person="1sg" class="past">na<b>raft</b>am</td></tr>
+        <tr><td>Present</td><td>mi- + present stem + ending</td><td data-person="1sg" class="present">mi<b>r</b>am <span class="formal">(miravam)</span></td></tr>
+        <tr><td>Present negative</td><td>nemi- + present stem + ending</td><td data-person="1sg" class="present">nemi<b>r</b>am <span class="formal">(nemiravam)</span></td></tr>
+      </table>
+      <p>Past stem: remove <strong>-an</strong> from the infinitive. Learn present stems separately.</p>
+      <p><strong>The only two exceptions:</strong></p>
+      <ol>
+        <li><strong>dâshtan</strong>: present (<span data-person="1sg" class="present"><b>dâr</b>am</span>, <span data-person="1sg" class="present">na<b>dâr</b>am</span>) conjugates like the past (<span data-person="1sg" class="past"><b>dâsht</b>am</span>, <span data-person="1sg" class="past">na<b>dâsht</b>am</span>).</li>
+        <li><strong>budan</strong>: present uses <strong>hast</strong> / <strong>nist</strong> + endings OR, if affirmative, just the endings; see To Be.</li>
+      </ol>
+    </section>
+    <div class="sheet-stack">
+    <section class="card">
+      <h3>Common Verb Stems</h3>
+      <table class="compact-table">
+        <tr><th>English</th><th>Infinitive</th><th>Past stem</th><th>Present stem</th></tr>
+        <tr><td>be</td><td>budan</td><td>bud</td><td>Irregular; see “To Be”</td></tr>
+        <tr><td>have</td><td>dâshtan</td><td>dâsht</td><td>dâr</td></tr>
+        <tr class="group-start"><td>go</td><td>raftan</td><td>raft</td><td>r <span class="formal">(rav)</span></td></tr>
+        <tr><td>say</td><td>goftan</td><td>goft</td><td>g <span class="formal">(guy)</span></td></tr>
+        <tr><td>give</td><td>dâdan</td><td>dâd</td><td>d <span class="formal">(deh)</span></td></tr>
+        <tr><td>come</td><td>umadan <span class="formal">(âmadan)</span></td><td>umad <span class="formal">(âmad)</span></td><td>â / yâ <span class="formal">(ây)</span></td></tr>
+        <tr class="group-start"><td>see</td><td>didan</td><td>did</td><td>bin</td></tr>
+        <tr><td>do / make</td><td>kardan</td><td>kard</td><td>kon</td></tr>
+        <tr><td>want</td><td>khâstan</td><td>khâst</td><td>khâ <span class="formal">(khâh)</span></td></tr>
+        <tr><td>eat</td><td>khordan</td><td>khord</td><td>khor</td></tr>
+        <tr><td>know</td><td>dunestan <span class="formal">(dânestan)</span></td><td>dunest <span class="formal">(dânest)</span></td><td>dun <span class="formal">(dân)</span></td></tr>
+        <tr><td>read</td><td>khundan <span class="formal">(khândan)</span></td><td>khund <span class="formal">(khând)</span></td><td>khun <span class="formal">(khân)</span></td></tr>
+        <tr><td>write</td><td>neveshtan</td><td>nevesht</td><td>nevis</td></tr>
+        <tr><td>drink</td><td>nushidan</td><td>nushid</td><td>nush</td></tr>
+        <tr><td>sleep</td><td>khâbidan</td><td>khâbid</td><td>khâb</td></tr>
+      </table>
+    </section>
+    <section class="card">
+      <h3>Word Order (SOV)</h3>
+      <table class="compact-table">
+        <tr><th>Subject</th><th>Time</th><th>Def. object</th><th>Place / to</th><th>Indef. obj.</th><th>Verb</th></tr>
+        <tr><td>man</td><td>diruz</td><td>ketâb-o</td><td>be Ali</td><td></td><td data-person="1sg" class="past"><b>dâd</b>am</td></tr>
+        <tr><td>—</td><td>fardâ</td><td></td><td>be Ali</td><td>ketâb</td><td data-person="1sg" class="present">mi<b>d</b>am</td></tr>
+      </table>
+      <p>Verb last; subject usually dropped. Definite objects take <strong>-o / ro</strong> <span class="formal">(râ)</span> and move early; indefinite objects sit right before the verb.</p>
+      <ol>
+        <li><strong>Motion verbs</strong>: destination after the verb: <span data-person="1sg" class="present">mi<b>r</b>am</span> khune.</li>
+        <li><strong>Progressive</strong>: dâram before the object: <span data-person="1sg" class="present"><b>dâr</b>am</span> ghazâ <span data-person="1sg" class="present">mi<b>khor</b>am</span>.</li>
+      </ol>
+      <p>More: <a href="tips.html#word-order">Tips &amp; Patterns → Word Order</a></p>
+    </section>
+    </div>
+    <section class="card numbers-card">
+      <h3>Numbers</h3>
+      <table class="compact-table">
+        <tr><th>#</th><th>Spoken / script</th><th>#</th><th>Spoken / script</th><th>#</th><th>Spoken / script</th></tr>
+        <tr><td>0</td><td>sefr <span class="persian" lang="fa">صفر</span></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>1</td><td>yek <span class="persian" lang="fa">یک</span></td><td>11</td><td>yâzdah <span class="persian" lang="fa">یازده</span></td><td>10</td><td>dah <span class="persian" lang="fa">ده</span></td></tr>
+        <tr><td>2</td><td>do <span class="persian" lang="fa">دو</span></td><td>12</td><td>davâzdah <span class="persian" lang="fa">دوازده</span></td><td>20</td><td>bist <span class="persian" lang="fa">بیست</span></td></tr>
+        <tr><td>3</td><td>se <span class="persian" lang="fa">سه</span></td><td>13</td><td>sizdah <span class="persian" lang="fa">سیزده</span></td><td>30</td><td>si <span class="persian" lang="fa">سی</span></td></tr>
+        <tr><td>4</td><td>châr <span class="persian" lang="fa">چهار</span></td><td>14</td><td>chârdah <span class="persian" lang="fa">چهارده</span></td><td>40</td><td>chel <span class="persian" lang="fa">چهل</span></td></tr>
+        <tr><td>5</td><td>panj <span class="persian" lang="fa">پنج</span></td><td>15</td><td>punzdah <span class="persian" lang="fa">پانزده</span></td><td>50</td><td>panjâh <span class="persian" lang="fa">پنجاه</span></td></tr>
+        <tr><td>6</td><td>shish <span class="persian" lang="fa">شش</span></td><td>16</td><td>shunzdah <span class="persian" lang="fa">شانزده</span></td><td>60</td><td>shast <span class="persian" lang="fa">شصت</span></td></tr>
+        <tr><td>7</td><td>haft <span class="persian" lang="fa">هفت</span></td><td>17</td><td>hivdah <span class="persian" lang="fa">هفده</span></td><td>70</td><td>haftâd <span class="persian" lang="fa">هفتاد</span></td></tr>
+        <tr><td>8</td><td>hasht <span class="persian" lang="fa">هشت</span></td><td>18</td><td>hijdah <span class="persian" lang="fa">هجده</span></td><td>80</td><td>hashtâd <span class="persian" lang="fa">هشتاد</span></td></tr>
+        <tr><td>9</td><td>noh <span class="persian" lang="fa">نه</span></td><td>19</td><td>nuzdah <span class="persian" lang="fa">نوزده</span></td><td>90</td><td>navad <span class="persian" lang="fa">نود</span></td></tr>
+        <tr><td>10</td><td>dah <span class="persian" lang="fa">ده</span></td><td>20</td><td>bist <span class="persian" lang="fa">بیست</span></td><td>100</td><td>sad <span class="persian" lang="fa">صد</span></td></tr>
+      </table>
+      <p>Compound: tens + <strong>-o-</strong> + ones · 25 = bist-o-panj</p>
+    </section>
+  </main>
+</body>
+</html>
