@@ -11,7 +11,7 @@ if [[ -z $chrome ]]; then
 fi
 
 mkdir -p pdf
-for page in reference verbs vocabulary tips; do
+for page in essentials reference verbs vocabulary tips; do
   "$chrome" --headless --no-pdf-header-footer --print-to-pdf="pdf/$page.pdf" "file://$PWD/$page.html" 2>/dev/null
   echo "pdf/$page.pdf"
 done

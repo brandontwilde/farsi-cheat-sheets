@@ -1,5 +1,6 @@
 const pages = [
   ['index.html', 'Home'],
+  ['essentials.html', 'Essentials (draft)'],
   ['reference.html', 'Quick Reference'],
   ['verbs.html', 'Verb Conjugations'],
   ['vocabulary.html', 'Vocabulary'],

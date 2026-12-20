@@ -256,6 +256,46 @@ tr.group-start > td {
   gap: inherit;
 }
 
+/* Essentials: two printed sides, each a two-column grid of stacked boxes. */
+.sheet-side-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  margin: 0.8rem 0 0;
+  padding-bottom: 0.15rem;
+}
+
+.sheet-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+/* Web-only expansion under a box: collapsed on screen, never printed. */
+details.more {
+  margin-top: 0.35rem;
+  border-top: 1px dashed var(--border);
+  padding-top: 0.25rem;
+  font-size: 0.8rem;
+}
+
+details.more > summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+details.more[open] > summary { margin-bottom: 0.3rem; }
+details.more ul { margin: 0.2rem 0; padding-left: 1.2rem; }
+details.more li { max-width: none; }
+details.more table { margin: 0.3rem 0; }
+
+.more-link { font-size: 0.8rem; }
+
 @media screen and (max-width: 760px) {
   .sheet-grid { grid-template-columns: minmax(0, 1fr); }
   .sheet-stack { grid-column: auto; grid-row: auto; }
@@ -295,9 +335,15 @@ tr.group-start > td {
   .dense-page h1 { font-size: 16pt; }
   .verb-table { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-  nav, .no-print {
+  nav, .no-print, details.more, .more-link {
     display: none;
   }
+
+  .sheet-side + .sheet-side { break-before: page; }
+  .sheet-side-title { margin-top: 0; font-size: 7pt; }
+  .reference-sheet .sheet-col { gap: 5pt; }
+  .reference-sheet td.persian,
+  .reference-sheet .persian { font-size: 8pt; }
 
   .card {
     break-inside: avoid;
